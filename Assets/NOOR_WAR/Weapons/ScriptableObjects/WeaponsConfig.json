@@ -1,0 +1,81 @@
+{
+  "project": "NOOR WAR AR",
+  "version": "1.0.0",
+  "weapons": [
+    {
+      "type": "M4",
+      "weaponName": "M4 Noor Tactical",
+      "weaponNameFa": "تفنگ لیزری M4 نور تاکتیکال",
+      "category": "Assault",
+      "rarity": "Rare",
+      "damage": 25,
+      "fireRate": 10,
+      "range": 100,
+      "magazineSize": 30,
+      "reloadDuration": 1.5,
+      "automatic": true,
+      "defaultBeamStyle": "BlueLaser",
+      "lod": { "lod0": 18400, "lod1": 7800, "lod2": 2600, "textureSize": "2K" }
+    },
+    {
+      "type": "AK47",
+      "weaponName": "AK-47 Plasma Kalash",
+      "weaponNameFa": "کلاشنیکف پلاسما AK-47",
+      "category": "Assault",
+      "rarity": "Epic",
+      "damage": 32,
+      "fireRate": 8,
+      "range": 110,
+      "magazineSize": 30,
+      "reloadDuration": 1.85,
+      "automatic": true,
+      "defaultBeamStyle": "BlueLaser",
+      "lod": { "lod0": 19600, "lod1": 8200, "lod2": 2850, "textureSize": "2K" }
+    },
+    {
+      "type": "Sniper",
+      "weaponName": "Horizon LR-90 Sniper",
+      "weaponNameFa": "اسنایپر دقیق افق LR-90",
+      "category": "Precision",
+      "rarity": "Legendary",
+      "damage": 90,
+      "fireRate": 1,
+      "range": 250,
+      "magazineSize": 5,
+      "reloadDuration": 2.3,
+      "automatic": false,
+      "defaultBeamStyle": "CyanPlasma",
+      "lod": { "lod0": 22400, "lod1": 9100, "lod2": 3100, "textureSize": "4K" }
+    },
+    {
+      "type": "KAR98",
+      "weaponName": "KAR98 Photon Bolt",
+      "weaponNameFa": "کاربین گلنگدنی KAR98 فوتون",
+      "category": "BoltAction",
+      "rarity": "Mythic",
+      "damage": 85,
+      "fireRate": 1,
+      "range": 220,
+      "magazineSize": 5,
+      "reloadDuration": 2.1,
+      "automatic": false,
+      "defaultBeamStyle": "BlueLaser",
+      "lod": { "lod0": 20100, "lod1": 8400, "lod2": 2900, "textureSize": "4K" }
+    },
+    {
+      "type": "UZI",
+      "weaponName": "UZI Neon Pulse",
+      "weaponNameFa": "مسلسل دستی UZI نئون پالس",
+      "category": "SMG",
+      "rarity": "Rare",
+      "damage": 18,
+      "fireRate": 14,
+      "range": 65,
+      "magazineSize": 32,
+      "reloadDuration": 1.25,
+      "automatic": true,
+      "defaultBeamStyle": "CyanPlasma",
+      "lod": { "lod0": 14800, "lod1": 6200, "lod2": 2100, "textureSize": "2K" }
+    }
+  ]
+}

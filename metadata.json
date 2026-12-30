@@ -1,0 +1,6 @@
+{
+  "name": "NOOR WAR AR — AAA 3D Weapon System",
+  "description": "Production-ready 3D laser-tag weapon showcase, first-person AR combat range, inventory system, and Unity Android + Blender 3D project files for NOOR WAR AR.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
